@@ -22,7 +22,7 @@ admin_table = dynamodb.Table("AdminUsers")
 vehicles_table = dynamodb.Table("Vehicles")
 bookings_table = dynamodb.Table("Bookings")
 
-SNS_TOPIC_ARN = "YOUR_SNS_TOPIC_ARN"
+SNS_TOPIC_ARN = "arn:aws:sns:us-east-1:746669240044:BookingNotifications:48260c43-20bf-4b22-a2ac-8c0869fd3c8a"
 
 # ================= FILE UPLOAD =================
 UPLOAD_FOLDER = "static/uploads"
